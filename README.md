@@ -1,26 +1,35 @@
 # Hi, I'm Hisham Albaiti
 
-Information Systems student at King Abdulaziz University in Jeddah, focused on cybersecurity **governance, risk and compliance (GRC)** and **data privacy** under Saudi Arabia's Personal Data Protection Law (PDPL).
+I'm a final-year Information Systems student at King Abdulaziz University in Jeddah, focused on **cybersecurity governance, risk and compliance (GRC)** and **data privacy**.
 
-I like building tools where AI does the reading and plain, auditable rules make the decisions.
+I like working out what a rule asks for, then building the control and the evidence behind it.
+
+## Senior project
+
+I lead **Sawn (صَوْن)**, a compliance platform for Saudi Arabia's Personal Data Protection Law (PDPL). It was presented as a poster at the 6th Hajj Conference & Exhibition in Jeddah (Nov 2026). The code is private.
 
 ## Projects
 
-| Project | What it does | Built with |
+| Project | What it shows | Built with |
 |---|---|---|
-| [Cyber Threat to Risk Register](https://github.com/hsa990/n8n-security-news-digest) | Turns daily security news into risk register entries mapped to NCA ECC domains, with rule-based escalation and an emailed risk brief | n8n, GPT-4o-mini, Google Sheets |
-| [Muashir (مؤشر)](https://github.com/hsa990/muashir) · [live site](https://muashir-sa.netlify.app) | Bilingual (Arabic/English) burnout early-warning web app, private by design: no backend, no accounts, no tracking | React, TypeScript, Vite, Tailwind |
-| [Personal Data Privacy Coach](https://github.com/hsa990/privacy-coach-web) | Privacy-awareness web app with a quiz, a scored dashboard and an admin panel for tips | ASP.NET Core MVC, EF Core, SQL Server |
+| [Cyber Threat to Risk Register](https://github.com/hsa990/n8n-security-news-digest) | Security news turned into risk register entries linked to NCA ECC domains. AI classifies, fixed rules decide what gets escalated | n8n, GPT-4o-mini, Google Sheets |
+| [TALAFI (تلافي)](https://github.com/hsa990/talafi) · [demo](https://talafi-demo.netlify.app) | Inventory assurance with segregation of duties, blind counts and an append-only audit log. FLOW Hackathon 2026, with Riyadh Barnawi | Next.js, TypeScript, PostgreSQL, Python |
+| [ECHOLOCK](https://github.com/hsa990/echolock) · [video](https://www.youtube.com/watch?v=oyKPt8Qv9d0) | A read-only Jira app that tests how much of a release's evidence depends on a single test run. Atlassian Codegeist 2026, Team SYNTRA | Atlassian Forge, TypeScript, React |
+| [HAYYAK (حيّاك)](https://github.com/hsa990/hayyak-v2) · [demo](https://hayyak-syntra.netlify.app) | An AI voice agent for telecom support that asks the caller before anything is charged. Telethon 2026, Team SYNTRA | React, TypeScript, FastAPI |
+| [Muashir (مؤشر)](https://github.com/hsa990/muashir) · [live site](https://muashir-sa.netlify.app) | A bilingual burnout self-check that is private by design: no backend, accounts or tracking | React, TypeScript, Vite |
+| [Personal Data Privacy Coach](https://github.com/hsa990/privacy-coach-web) | A privacy awareness quiz with recommendations. Course project with Obai Merdad | ASP.NET Core MVC, SQL Server |
 
-## Working on now
+The hackathon projects are prototypes and use synthetic or simulated data.
 
-- **PDPL Compliance Operations Platform** (senior project): breach impact analysis and data subject request handling under the PDPL. Presented at the 6th Hajj Conference & Exhibition, Jeddah (Nov 2026).
-- **PhishGuard**: an AI agent that triages reported phishing emails on a local LLM, with human approval before any action.
+## Certifications and courses
 
-## Focus areas
+- ISO/IEC 27001:2022 Information Security Associate (SkillFront)
+- Google Cybersecurity Professional Certificate
+- Fortinet NSE 1 and NSE 2 Certified in Cybersecurity
+- SDAIA Personal Data Protection course
 
-GRC · Data privacy (PDPL) · NCA ECC · Risk management · Agentic AI with governance built in
+In progress: CompTIA Security+, INE Certified Risk Analyst (eCRA) and IAPP CIPM.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/hishamalbaiti)
+I'm looking for internships and graduate roles in GRC, IT risk and data privacy in Saudi Arabia. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/hishamalbaiti).
