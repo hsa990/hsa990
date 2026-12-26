@@ -27,15 +27,17 @@ The hackathon projects are prototypes. All except the fire record use synthetic 
 
 ## Courses and certificates
 
-- ISO/IEC 27001:2022 Information Security Associate, SkillFront · [Verify](https://www.skillfront.com/Badges/79322917437844)
-- Google Cybersecurity Professional Certificate, Google · [Verify](https://www.credly.com/badges/41ac7d19-55a9-4334-8937-09d81aeb474c)
-- Fortinet NSE 1 Certified in Cybersecurity, Fortinet · [Verify](https://www.credly.com/badges/8dca8cca-0b0a-4156-aad2-47b545fa3ed9)
-- Fortinet NSE 2 Certified in Cybersecurity, Fortinet · [Verify](https://www.credly.com/badges/b9dbb76d-b575-45e5-aa65-3f3c2e7ac998)
-- Fortinet NSE 3 Certified in Cybersecurity, Fortinet · [Verify](https://www.credly.com/badges/21ae0d4b-d394-4112-b025-728bff51098b)
-- Personal Data Protection course, SDAIA · [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=494&certificate=SC26-003W2)
-- AI Concepts for Developers and Technology Professionals, SDAIA · [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=618&certificate=SC26-003W1)
-- Building effective human-agent teams, Claude Academy · [Verify](https://academy.claude.com/verify/c6a9d49b437cb474635842cf163f3687)
-- NASA Space Apps Challenge 2026, Galactic Problem Solver (participation), NASA Space Apps
+| Name | Issuer | Proof |
+|:---|:---|:---|
+| ISO/IEC 27001:2022 Information Security Associate | SkillFront | [Verify](https://www.skillfront.com/Badges/79322917437844) |
+| Google Cybersecurity Professional Certificate | Google | [Verify](https://www.credly.com/badges/41ac7d19-55a9-4334-8937-09d81aeb474c) |
+| Fortinet NSE 1 Certified in Cybersecurity | Fortinet | [Verify](https://www.credly.com/badges/8dca8cca-0b0a-4156-aad2-47b545fa3ed9) |
+| Fortinet NSE 2 Certified in Cybersecurity | Fortinet | [Verify](https://www.credly.com/badges/b9dbb76d-b575-45e5-aa65-3f3c2e7ac998) |
+| Fortinet NSE 3 Certified in Cybersecurity | Fortinet | [Verify](https://www.credly.com/badges/21ae0d4b-d394-4112-b025-728bff51098b) |
+| Personal Data Protection course | SDAIA | [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=494&certificate=SC26-003W2) |
+| AI Concepts for Developers and Technology Professionals | SDAIA | [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=618&certificate=SC26-003W1) |
+| Building effective human-agent teams | Claude Academy | [Verify](https://academy.claude.com/verify/c6a9d49b437cb474635842cf163f3687) |
+| NASA Space Apps Challenge 2026, Galactic Problem Solver (participation) | NASA Space Apps |  |
 
 **English:** IELTS Academic, overall band 7.0, British Council, March 2023
 
