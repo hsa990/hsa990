@@ -37,7 +37,6 @@ The hackathon projects are prototypes. All except the fire record use synthetic 
 | Personal Data Protection course | SDAIA | [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=494&certificate=SC26-003W2) |
 | AI Concepts for Developers and Technology Professionals | SDAIA | [Verify](https://athkax.sdaia.gov.sa/certificate-verification?type=Course&id=618&certificate=SC26-003W1) |
 | Building effective human-agent teams | Claude Academy | [Verify](https://academy.claude.com/verify/c6a9d49b437cb474635842cf163f3687) |
-| NASA Space Apps Challenge 2026, Galactic Problem Solver (participation) | NASA Space Apps |  |
 
 **English:** IELTS Academic, overall band 7.0, British Council, March 2023
 
